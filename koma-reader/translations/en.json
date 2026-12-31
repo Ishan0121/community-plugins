@@ -1,0 +1,32 @@
+{
+  "settings": {
+    "python": {
+      "label": "Python executable",
+      "description": "Python used to run the Koma Reader backend. Point it at a virtual environment if curl_cffi is installed there."
+    },
+    "local_dir": {
+      "label": "Local library folder",
+      "description": "Optional folder containing .cbz archives or chapter image folders. Defaults to ~/Downloads/Manga."
+    },
+    "anilist_token": {
+      "label": "AniList access token",
+      "description": "Optional AniList OAuth token for syncing chapter progress directly from Series Detail."
+    },
+    "glyph": {
+      "label": "Icon",
+      "description": "Glyph shown in the Noctalia bar widget."
+    },
+    "show_label": {
+      "label": "Show text label",
+      "description": "Display a short text label next to the icon in the bar."
+    },
+    "text": {
+      "label": "Label text",
+      "description": "Text shown when Show text label is enabled."
+    },
+    "tooltip": {
+      "label": "Tooltip",
+      "description": "Base tooltip text shown when hovering the bar widget."
+    }
+  }
+}
